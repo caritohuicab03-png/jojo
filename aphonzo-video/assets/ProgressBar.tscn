@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://dn7rnv4qfqhrt"]
+
+[ext_resource type="Texture2D" uid="uid://c2s5qx7kdwvnf" path="res://img/progressbar/pagress2.png" id="1_7t27v"]
+[ext_resource type="Texture2D" uid="uid://brr5f5u1ouy0o" path="res://img/progressbar/pagress1.png" id="2_pxjx1"]
+[ext_resource type="Texture2D" uid="uid://bkpdlrbks6gk3" path="res://img/progressbar/pagress3.png" id="3_hblrf"]
+[ext_resource type="Script" uid="uid://d16ggq7svmnr6" path="res://ctrlProgressBar.gd" id="4_mf5hq"]
+[ext_resource type="FontFile" uid="uid://bd5fl3lsbuwot" path="res://fonts/Games.ttf" id="5_pxjx1"]
+
+[node name="ProgressBar" type="TextureProgressBar" unique_id=2041979630]
+offset_right = 40.0
+offset_bottom = 40.0
+texture_under = ExtResource("1_7t27v")
+texture_over = ExtResource("2_pxjx1")
+texture_progress = ExtResource("3_hblrf")
+script = ExtResource("4_mf5hq")
+
+[node name="txTitulo" type="Label" parent="." unique_id=1717157063]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 59.0
+offset_right = 75.0
+offset_bottom = 82.0
+theme_override_colors/font_color = Color(1, 1, 0.6313726, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(0, 0.54901963, 0.77254903, 1)
+theme_override_constants/outline_size = 4
+theme_override_constants/shadow_outline_size = 0
+theme_override_fonts/font = ExtResource("5_pxjx1")
+theme_override_font_sizes/font_size = 21
+text = "Bateria"

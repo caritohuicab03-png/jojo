@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://dd15k6n5ruysi"]
+
+[ext_resource type="Texture2D" uid="uid://e76ke1fdlc7s" path="res://img/bateria.png" id="1_dwhba"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sol71"]
+atlas = ExtResource("1_dwhba")
+region = Rect2(0, 0, 250, 416)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x3ajl"]
+atlas = ExtResource("1_dwhba")
+region = Rect2(250, 0, 250, 416)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u4wp7"]
+atlas = ExtResource("1_dwhba")
+region = Rect2(500, 0, 250, 416)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1inhi"]
+atlas = ExtResource("1_dwhba")
+region = Rect2(750, 0, 250, 416)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1yurb"]
+atlas = ExtResource("1_dwhba")
+region = Rect2(1000, 0, 250, 416)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_j2eoc"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sol71")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x3ajl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u4wp7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1inhi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1yurb")
+}],
+"loop": true,
+"name": &"charging",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_eq8o4"]
+size = Vector2(208, 369)
+
+[node name="Bateria" type="Area2D" unique_id=550842479]
+scale = Vector2(0.25, 0.25)
+collision_layer = 8
+collision_mask = 0
+
+[node name="body" type="AnimatedSprite2D" parent="." unique_id=1654189302]
+sprite_frames = SubResource("SpriteFrames_j2eoc")
+animation = &"charging"
+autoplay = "charging"
+frame_progress = 0.952957
+
+[node name="colision" type="CollisionShape2D" parent="." unique_id=2133306607]
+position = Vector2(-12, -0.5)
+shape = SubResource("RectangleShape2D_eq8o4")

@@ -1,0 +1,219 @@
+[gd_scene format=3 uid="uid://cibc3m1cfimpm"]
+
+[ext_resource type="Script" uid="uid://sas5w7bl7ujl" path="res://assets/ctrlAlphonzo.gd" id="1_8vx8m"]
+[ext_resource type="Texture2D" uid="uid://c8lwqlwwg2266" path="res://img/Alphonzo.png" id="1_lkql4"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q73oo"]
+atlas = ExtResource("1_lkql4")
+region = Rect2(0, 777, 163, 259)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n6yi0"]
+atlas = ExtResource("1_lkql4")
+region = Rect2(163, 777, 163, 259)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_appkk"]
+atlas = ExtResource("1_lkql4")
+region = Rect2(326, 777, 163, 259)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mhb7h"]
+atlas = ExtResource("1_lkql4")
+region = Rect2(489, 777, 163, 259)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kxj7a"]
+atlas = ExtResource("1_lkql4")
+region = Rect2(652, 777, 163, 259)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8vx8m"]
+atlas = ExtResource("1_lkql4")
+region = Rect2(0, 0, 163, 259)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x62os"]
+atlas = ExtResource("1_lkql4")
+region = Rect2(163, 0, 163, 259)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ek4h5"]
+atlas = ExtResource("1_lkql4")
+region = Rect2(0, 518, 163, 259)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_00vus"]
+atlas = ExtResource("1_lkql4")
+region = Rect2(163, 518, 163, 259)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xf67b"]
+atlas = ExtResource("1_lkql4")
+region = Rect2(326, 518, 163, 259)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kptjr"]
+atlas = ExtResource("1_lkql4")
+region = Rect2(489, 518, 163, 259)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_or05q"]
+atlas = ExtResource("1_lkql4")
+region = Rect2(652, 518, 163, 259)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d0tau"]
+atlas = ExtResource("1_lkql4")
+region = Rect2(0, 259, 163, 259)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b7ois"]
+atlas = ExtResource("1_lkql4")
+region = Rect2(163, 259, 163, 259)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kdp84"]
+atlas = ExtResource("1_lkql4")
+region = Rect2(326, 259, 163, 259)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y3jve"]
+atlas = ExtResource("1_lkql4")
+region = Rect2(489, 259, 163, 259)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d1glh"]
+atlas = ExtResource("1_lkql4")
+region = Rect2(652, 259, 163, 259)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fnvx5"]
+atlas = ExtResource("1_lkql4")
+region = Rect2(652, 518, 163, 259)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nkfqf"]
+atlas = ExtResource("1_lkql4")
+region = Rect2(326, 0, 163, 259)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4eydx"]
+atlas = ExtResource("1_lkql4")
+region = Rect2(489, 0, 163, 259)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kot77"]
+atlas = ExtResource("1_lkql4")
+region = Rect2(652, 0, 163, 259)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a81rb"]
+atlas = ExtResource("1_lkql4")
+region = Rect2(815, 0, 163, 259)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_q73oo"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q73oo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n6yi0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_appkk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mhb7h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kxj7a")
+}],
+"loop": false,
+"name": &"damage",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.5,
+"texture": SubResource("AtlasTexture_8vx8m")
+}, {
+"duration": 1.5,
+"texture": SubResource("AtlasTexture_x62os")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ek4h5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_00vus")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xf67b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kptjr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_or05q")
+}],
+"loop": true,
+"name": &"jump",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_d0tau")
+}, {
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_b7ois")
+}, {
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_kdp84")
+}, {
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_y3jve")
+}, {
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_d1glh")
+}, {
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_fnvx5")
+}],
+"loop": true,
+"name": &"run",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_nkfqf")
+}, {
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_4eydx")
+}, {
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_kot77")
+}, {
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_a81rb")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lkql4"]
+size = Vector2(122, 101)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_8vx8m"]
+radius = 57.0
+
+[node name="Alphonzo" type="CharacterBody2D" unique_id=644880521]
+collision_layer = 2
+script = ExtResource("1_8vx8m")
+
+[node name="body" type="AnimatedSprite2D" parent="." unique_id=1117725422]
+position = Vector2(-3.5, 0.5)
+sprite_frames = SubResource("SpriteFrames_q73oo")
+animation = &"run"
+autoplay = "idle"
+
+[node name="colision" type="CollisionShape2D" parent="." unique_id=413921230]
+position = Vector2(-10, 61.5)
+shape = SubResource("RectangleShape2D_lkql4")
+
+[node name="camara" type="Camera2D" parent="." unique_id=1215116812]
+
+[node name="DetectEnemy" type="Area2D" parent="." unique_id=1465198475]
+collision_layer = 2
+collision_mask = 28
+
+[node name="colision2" type="CollisionShape2D" parent="DetectEnemy" unique_id=516283291]
+position = Vector2(-16, 40)
+shape = SubResource("CircleShape2D_8vx8m")
+
+[connection signal="animation_finished" from="body" to="." method="_finishDamage"]
+[connection signal="area_entered" from="DetectEnemy" to="." method="_choqueObjeto"]

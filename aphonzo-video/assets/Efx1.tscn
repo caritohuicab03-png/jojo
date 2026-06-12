@@ -1,0 +1,4 @@
+[gd_scene format=3 uid="uid://c8p5eu5erg4ww"]
+
+[node name="Efx1" type="AudioStreamPlayer" unique_id=832970972]
+bus = &"Efx1"

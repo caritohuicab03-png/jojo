@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://kvyciq8u6g38"]
+
+[ext_resource type="Script" uid="uid://37xy0mwfcvyv" path="res://escenas/ctrlMenuinicial.gd" id="1_8kksb"]
+[ext_resource type="FontFile" uid="uid://bd5fl3lsbuwot" path="res://fonts/Games.ttf" id="2_cjf2c"]
+[ext_resource type="Texture2D" uid="uid://cx1kyxf8crxux" path="res://img/fondoMenu.png" id="2_dc1wf"]
+[ext_resource type="FontFile" uid="uid://d0ahmgigv76oq" path="res://fonts/Pixelout Personal Use Only.ttf" id="4_dc1wf"]
+
+[node name="menuInicial" type="Node2D" unique_id=1066961227]
+script = ExtResource("1_8kksb")
+
+[node name="background" type="ColorRect" parent="." unique_id=1455810264]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -59.0
+offset_top = -16.0
+offset_right = 1200.0
+offset_bottom = 800.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 8
+color = Color(0.09378349, 0.36323863, 0.35508958, 1)
+
+[node name="Menu" type="TextureRect" parent="." unique_id=1434049895]
+offset_left = -180.0
+offset_top = -93.0
+offset_right = 1664.0
+offset_bottom = 760.0
+texture = ExtResource("2_dc1wf")
+
+[node name="brnPlay" type="Button" parent="." unique_id=1670087407]
+offset_left = 172.0
+offset_top = 346.0
+offset_right = 472.0
+offset_bottom = 406.0
+theme_override_fonts/font = ExtResource("2_cjf2c")
+theme_override_font_sizes/font_size = 25
+text = "Iniciar juego"
+
+[node name="btnSalir" type="Button" parent="." unique_id=1367655879]
+offset_left = 520.0
+offset_top = 344.0
+offset_right = 820.0
+offset_bottom = 404.0
+theme_override_fonts/font = ExtResource("2_cjf2c")
+theme_override_font_sizes/font_size = 25
+text = "Salir del juego"
+
+[node name="Label" type="Label" parent="." unique_id=732196598]
+offset_left = 293.0
+offset_top = 134.0
+offset_right = 796.0
+offset_bottom = 209.0
+theme_override_colors/font_color = Color(0.0017748154, 0, 0.18265918, 1)
+theme_override_fonts/font = ExtResource("4_dc1wf")
+theme_override_font_sizes/font_size = 38
+text = "Alphonzo:
+ Entre ruinas y sircuitos"
+
+[connection signal="pressed" from="brnPlay" to="." method="_onPlay"]
+[connection signal="pressed" from="btnSalir" to="." method="_onExit"]

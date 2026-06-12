@@ -1,0 +1,84 @@
+[gd_scene format=3 uid="uid://hi7hxebmeol"]
+
+[ext_resource type="Texture2D" uid="uid://cgkgqt2f32ee3" path="res://img/circuitfail.png" id="1_aowdl"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o6qwu"]
+atlas = ExtResource("1_aowdl")
+region = Rect2(0, 0, 152, 174)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1yq67"]
+atlas = ExtResource("1_aowdl")
+region = Rect2(152, 0, 152, 174)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cwcwt"]
+atlas = ExtResource("1_aowdl")
+region = Rect2(304, 0, 152, 174)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mpn35"]
+atlas = ExtResource("1_aowdl")
+region = Rect2(456, 0, 152, 174)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x7nx5"]
+atlas = ExtResource("1_aowdl")
+region = Rect2(0, 174, 152, 174)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yhav1"]
+atlas = ExtResource("1_aowdl")
+region = Rect2(152, 174, 152, 174)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mjyci"]
+atlas = ExtResource("1_aowdl")
+region = Rect2(304, 174, 152, 174)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cxhii"]
+atlas = ExtResource("1_aowdl")
+region = Rect2(456, 174, 152, 174)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yju5x"]
+animations = [{
+"frames": [{
+"duration": 0.4,
+"texture": SubResource("AtlasTexture_o6qwu")
+}, {
+"duration": 0.4,
+"texture": SubResource("AtlasTexture_1yq67")
+}, {
+"duration": 0.4,
+"texture": SubResource("AtlasTexture_cwcwt")
+}, {
+"duration": 0.4,
+"texture": SubResource("AtlasTexture_mpn35")
+}, {
+"duration": 0.4,
+"texture": SubResource("AtlasTexture_x7nx5")
+}, {
+"duration": 0.4,
+"texture": SubResource("AtlasTexture_yhav1")
+}, {
+"duration": 0.4,
+"texture": SubResource("AtlasTexture_mjyci")
+}, {
+"duration": 0.6,
+"texture": SubResource("AtlasTexture_cxhii")
+}],
+"loop": true,
+"name": &"fail",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_2scis"]
+radius = 52.3259
+
+[node name="Circuit" type="Area2D" unique_id=2136058138]
+collision_layer = 4
+collision_mask = 0
+
+[node name="body" type="AnimatedSprite2D" parent="." unique_id=430896345]
+sprite_frames = SubResource("SpriteFrames_yju5x")
+animation = &"fail"
+autoplay = "fail"
+frame_progress = 0.40235278
+
+[node name="colision" type="CollisionShape2D" parent="." unique_id=1728233152]
+z_index = 1
+shape = SubResource("CircleShape2D_2scis")

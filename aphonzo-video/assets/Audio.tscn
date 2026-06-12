@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://6v5kvgplv5th"]
+
+[node name="Audio" type="AudioStreamPlayer" unique_id=298652999]
+process_mode = 3
+bus = &"Audio"
